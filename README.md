@@ -19,7 +19,7 @@ Saya merupakan mahasiswa Informatika yang sedang mempelajari berbagai bidang tek
 
 ### Connect with Me
 - GitHub: [@wicandry](https://github.com/wicandry)
-- LinkedIn: [Your LinkedIn Profile](YOUR_LINKEDIN_URL)
+- LinkedIn: [Your LinkedIn Profile](linkedin.com/in/wicandrydamelumbangaol)
 
 ---
 
