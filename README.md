@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Wicandry! 👋
 
-<!--
-**wicandry/wicandry** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an Informatics student who enjoys learning about programming and technology.
 
-Here are some ideas to get you started:
+Currently exploring different areas of software development, learning new technologies, and building projects along the way.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Saya merupakan mahasiswa Informatika yang sedang mempelajari berbagai bidang teknologi, mengembangkan kemampuan pemrograman, dan mencoba membangun berbagai project sebagai bagian dari proses belajar.
+
+### Currently Learning
+- Programming
+- Object-Oriented Programming
+- Web Development
+- Software Development
+
+### A Little About Me
+- 🎓 Informatics Undergraduate Student
+- 💻 Interested in programming and technology
+- 🌱 Always learning and exploring new things
+
+### Connect with Me
+- GitHub: [@wicandry](https://github.com/wicandry)
+- LinkedIn: [Your LinkedIn Profile](YOUR_LINKEDIN_URL)
+
+---
+
+*Learning, exploring, and growing one step at a time.*
